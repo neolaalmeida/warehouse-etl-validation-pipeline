@@ -1,0 +1,11 @@
+event_id,machine_id,event_type,location,timestamp,item_id,status
+1,RBT_01,pickup,zone_a,2024-05-01 08:00:00,ITEM_1001,ok
+2,RBT_02,dropoff,zone_b,2024/05/01 08:05:00,ITEM_1002,ok
+3,RBT_03,scan,zone_c,05-01-2024 08:10:00,ITEM_1003,ok
+4,RBT_01,pickup,zone_a,2024-05-01 08:00:00,ITEM_1001,ok
+5,,error,zone_d,2024-05-01 08:20:00,ITEM_1004,failure
+6,RBT_04, move ,zone_e,invalid_date,ITEM_1005,ok
+7,RBT_05,dropoff,,2024-05-01 08:30:00,ITEM_1006,ok
+8,RBT_06,unknown,zone_f,2024-05-01 08:35:00,ITEM_1007,ok
+9,RBT_07,scan,zone_g,2024-05-01 08:40:00,,ok
+10,RBT_08,pickup,zone_h,2024-05-01 08:45:00,ITEM_1008,

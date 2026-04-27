@@ -1,0 +1,9 @@
+WAREHOUSE DATA VALIDATION REPORT
+========================================
+Total rows: 10
+Missing machine_id values: 0
+Missing item_id values: 0
+Invalid timestamps: 3
+Invalid event types: 1
+Duplicate rows: 0
+Missing status values: 0
